@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Увлечения – Арина | Программная инженерия</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <!-- Шапка: логотип и главное меню -->
+    <header class="site-header">
+      <div class="ticker"><span>✿ Добро пожаловать на мой сайт-профиль! ✿ СКФУ, группа ПИЖ-б-о-26-1 ✿</span></div>
+      <div class="brand">
+        <img class="brand-logo" src="images/logo.png" alt="" width="56" height="56">
+        <h1>Арина | Программная инженерия</h1>
+      </div>
+      <input type="checkbox" id="burger" class="burger-toggle" aria-label="Открыть меню">
+      <label for="burger" class="burger"><span></span><span></span><span></span></label>
+      <nav class="site-menu" aria-label="Главное меню">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">Обо мне</a></li>
+          <li><a href="friends.html">Друзья</a></li>
+          <li><a href="hobbies.html" aria-current="page">Увлечения</a></li>
+          <li><a href="group.html">Группа</a></li>
+          <li><a href="sps.html">СПС</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Левая боковая панель: навигация по странице -->
+    <nav class="side-nav" aria-label="Разделы страницы">
+      <h2>Навигация</h2>
+      <ul>
+        <li><a href="#hobbies">Мои увлечения</a></li>
+        <li><a href="#more">Ещё я люблю</a></li>
+      </ul>
+      <p>Спорт, музыка и не только.</p>
+      <button type="button" id="theme-btn">Сменить тему</button>
+    </nav>
+
+    <!-- Основное содержимое -->
+    <main class="content">
+      <section id="hobbies">
+        <h2>Мои увлечения</h2>
+        <p>В свободное от учёбы время я стараюсь заниматься тем, что приносит удовольствие и помогает восстанавливать силы.</p>
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Спортивный зал</h3>
+            <img src="images/hobby1.jpg" alt="Занятия в спортивном зале" width="220" height="292">
+            <p>Мне нравится поддерживать себя в форме. Я люблю всё, что связано с тренировками и здоровым образом жизни.</p>
+            <p>Я регулярно посещаю спортивный зал и выполняю упражнения на разные группы мышц. Тренировки помогают снимать стресс и переключаться после учёбы.</p>
+            <p>Раньше я ходила на танцы, а сейчас выбрала зал, потому что мне нравится работать над собой в спокойном темпе.</p>
+          </article>
+          <article class="card">
+            <h3>Музыка и фортепиано</h3>
+            <img src="images/hobby2.jpg" alt="Фортепиано" width="220" height="292">
+            <p>Я играю на фортепиано. Это занятие помогает расслабиться и отвлечься от учёбы.</p>
+            <p>Игра требует терпения и внимания, но именно это мне и нравится. Когда получается сыграть красивую мелодию, я испытываю настоящее удовольствие.</p>
+            <p>Я считаю, что увлечения помогают оставаться интересным и разносторонним человеком.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="more">
+        <h2>Ещё я люблю</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Животные</h3>
+            <p>Особенно кошек: они создают уют и поднимают настроение.</p>
+          </article>
+          <article class="card">
+            <h3>Танцы</h3>
+            <p>Раньше я ходила на танцы и часто вспоминаю эти занятия.</p>
+          </article>
+          <article class="card">
+            <h3>Программирование</h3>
+            <p>Интересно создавать полезные вещи и красивые интерфейсы.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="gallery">
+        <h2>Галерея</h2>
+        <img class="gallery-main" id="gallery-main" src="images/hobby1.jpg" alt="Спортивный зал">
+        <div class="thumbs">
+          <button type="button" class="thumb"><img src="images/hobby1.jpg" alt="Спортивный зал"></button>
+          <button type="button" class="thumb"><img src="images/hobby2.jpg" alt="Фортепиано"></button>
+          <button type="button" class="thumb"><img src="images/group.jpg" alt="Учебная группа"></button>
+        </div>
+      </section>
+
+      <section id="slider">
+        <h2>Слайдер</h2>
+        <img class="slide" id="slide" src="images/hobby1.jpg" alt="Спортивный зал">
+        <div class="controls">
+          <button type="button" id="prev-btn">Назад</button>
+          <span id="slide-info">1 / 3</span>
+          <button type="button" id="next-btn">Вперёд</button>
+        </div>
+      </section>
+
+      <section id="table">
+        <h2>Таблица увлечений</h2>
+        <div class="table-wrap">
+        <table>
+          <caption>Мои хобби</caption>
+          <thead><tr><th scope="col">Название</th><th scope="col">Описание</th><th scope="col">Оценка</th></tr></thead>
+          <tbody>
+            <tr><td>Спортивный зал</td><td>Тренировки на разные группы мышц</td><td>9/10</td></tr>
+            <tr><td>Фортепиано</td><td>Игра на инструменте</td><td>10/10</td></tr>
+            <tr><td>Животные</td><td>Особенно кошки</td><td>10/10</td></tr>
+            <tr><td>Танцы</td><td>Занималась раньше</td><td>8/10</td></tr>
+          </tbody>
+          <tfoot><tr><td colspan="3">Средняя оценка: 9,25</td></tr></tfoot>
+        </table>
+        </div>
+      </section>
+
+      <section id="todo">
+        <h2>Список дел</h2>
+        <form class="form" id="todo-form">
+          <label for="todo-input">Новая задача</label>
+          <input type="text" id="todo-input" maxlength="80">
+          <small class="error" id="todo-error"></small>
+          <button type="submit">Добавить</button>
+        </form>
+        <ul class="todo-list" id="todo-list"></ul>
+      </section>
+    </main>
+
+    <!-- Правая боковая панель -->
+    <aside class="side-info">
+      <h2>Интересный факт</h2>
+      <p>Моё увлечение программированием началось с решения задач по Python.</p>
+      <p>Увлечения делают жизнь ярче и помогают справляться с трудностями.</p>
+    </aside>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Попова Арина Валерьевна</p>
+      <p id="clock"></p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
