@@ -1,66 +1,419 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Моя родословная</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя родословная — Попова Арина</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.7;
+            color: #44352e;
+            background: #f7f3ed;
+        }
+
+        header {
+            text-align: center;
+            padding: 45px 20px;
+            background: #725747;
+            color: white;
+        }
+
+        header h1 {
+            margin-bottom: 5px;
+        }
+
+        nav {
+            background: #e8ded1;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav a {
+            color: #543c2e;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #a45c36;
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 1050px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        section, aside {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+        }
+
+        h2 {
+            color: #805c45;
+            border-bottom: 2px solid #d8c3ad;
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            color: #946c50;
+        }
+
+        .tree {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .generation {
+            background: #f4eee7;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 5px solid #a77c5c;
+        }
+
+        .family-branches {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 15px;
+        }
+
+        .branch {
+            background: #faf7f3;
+            border: 1px solid #dfd0c0;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .person {
+            background: #eee2d5;
+            padding: 10px;
+            border-radius: 7px;
+            margin: 8px 0;
+        }
+
+        article {
+            margin-bottom: 20px;
+        }
+
+        a {
+            color: #875b3e;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #725747;
+            color: white;
+        }
+
+        footer a {
+            color: white;
+        }
+
+        @media (max-width: 650px) {
+            .family-branches {
+                grid-template-columns: 1fr;
+            }
+
+            header {
+                padding: 30px 15px;
+            }
+
+            section, aside {
+                padding: 17px;
+            }
+        }
+    </style>
 </head>
+
 <body>
- <!-- Шапка страницы -->
- <header>
-   <h1>Моя родословная</h1>
-   <p>Семья Арины Поповой</p>
- </header>
- <!-- Основное содержимое -->
- <main>
-   <!-- Генеалогическое дерево: поколения и члены семьи -->
-   <section>
-     <h2>Генеалогическое дерево</h2>
-     <ul>
-      <li>Первое поколение — бабушки и дедушки
+
+<header>
+    <h1>Моя родословная</h1>
+    <p>История семьи Поповой Арины Валерьевны</p>
+    <p>Четыре поколения нашей семьи</p>
+</header>
+
+<nav>
+    <h2>Навигация по сайту</h2>
+    <ul>
+        <li><a href="index.html">Главная страница</a></li>
+        <li><a href="index.html#info">Краткая информация</a></li>
+        <li><a href="index.html#skills">Навыки</a></li>
+        <li><a href="index.html#achievements">Достижения</a></li>
+        <li><a href="family.html">Моя родословная</a></li>
+        <li><a href="film.html">Мой любимый фильм</a></li>
+    </ul>
+</nav>
+
+<main>
+
+    <section id="introduction">
+        <h2>История моей семьи</h2>
+
+        <article>
+            <h3>О нашей семье</h3>
+
+            <p>
+                Семья — важная часть моей жизни. У каждого поколения
+                есть своя история, воспоминания и жизненный опыт.
+             Мне интересно узнавать больше о своих предках,
+                сохранять семейные традиции и изучать историю
+                обеих ветвей нашей семьи.
+            </p>
+
+            <p>
+                Моя родословная объединяет родственников по маминой
+                и папиной линиям. Часть семьи связана со
+                Ставропольским краем, а родственники по папиной
+                линии живут в Риге, Латвия.
+            </p>
+        </article>
+    </section>
+
+    <section id="tree">
+        <h2>Генеалогическое дерево</h2>
+
+        <p>
+            В родословной представлены четыре поколения:
+            прадедушки и прабабушки, бабушки и дедушки,
+            родители и дети.
+        </p>
+
+        <div class="tree">
+
+            <div class="generation">
+                <h3>Первое поколение — прабабушки и прадедушки</h3>
+
+                <div class="family-branches">
+
+                    <div class="branch">
+                        <h3>Папина линия</h3>
+
+                        <p><strong>Со стороны дедушки Анатолия:</strong></p>
+                        <div class="person">Клавдия Яковлевна — прабабушка</div>
+                        <div class="person">Иван Фролович — прадедушка</div>
+
+                        <p><strong>Со стороны бабушки Аллы:</strong></p>
+                        <div class="person">Анна Терентьевна — прабабушка</div>
+                        <div class="person">Павел Семёнович — прадедушка</div>
+                    </div>
+
+                    <div class="branch">
+                        <h3>Мамина линия</h3>
+
+                        <p><strong>Со стороны дедушки Анатолия:</strong></p>
+                        <div class="person">Аким Башлай — прадедушка</div>
+                        <div class="person">
+                            Анна — прабабушка
+                            (девичья фамилия неизвестна)
+                        </div>
+
+                        <p><strong>Со стороны бабушки Лидии:</strong></p>
+                        <div class="person">Иосиф Еремченко — прадедушка</div>
+                        <div class="person">
+                            Нина — прабабушка
+                            (девичья фамилия неизвестна)
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="generation">
+                <h3>Второе поколение — бабушки и дедушки</h3>
+
+                <div class="family-branches">
+
+                    <div class="branch">
+                        <h3>Папина сторона</h3>
+                        <div class="person">Дедушка — Анатолий Попов</div>
+                        <div class="person">Бабушка — Алла Попова</div>
+                        <p>Место проживания семьи — Рига, Латвия.</p>
+                    </div>
+
+                    <div class="branch">
+                        <h3>Мамина сторона</h3>
+                        <div class="person">Дедушка — Анатолий Башлай</div>
+                        <div class="person">Бабушка — Лидия Еремченко</div>
+                        <p>Место проживания семьи — Ставропольский край.</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="generation">
+                <h3>Третье поколение — родители</h3>
+
+                <div class="family-branches">
+                    <div class="person">Мама — Светлана</div>
+                    <div class="person">Папа — Валерий</div>
+                </div>
+            </div>
+
+            <div class="generation">
+                <h3>Четвёртое поколение — дети</h3>
+
+                <div class="family-branches">
+                    <div class="person">Я — Арина</div>
+                    <div class="person">Моя сестра — Полина</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="geography">
+        <h2>География нашей семьи</h2>
+
+        <article>
+            <h3>Папина линия — Латвия</h3>
+            <p>
+             Родственники по папиной линии связаны с городом
+                Рига в Латвии. Это одна из важных частей истории
+                нашей семьи.
+            </p>
+        </article>
+
+        <article>
+            <h3>Мамина линия — Ставропольский край</h3>
+            <p>
+                Родственники по маминой линии связаны со
+                Ставропольским краем. Здесь находится другая
+                ветвь нашей семейной истории.
+            </p>
+        </article>
+    </section>
+
+    <section id="traditions">
+        <h2>Семейные традиции</h2>
+
+        <article>
+            <h3>Совместные праздники</h3>
+            <p>
+                Мы вместе встречаем Новый год, а дни рождения
+                отмечаем за общим столом. Такие встречи помогают
+                сохранять тёплые отношения между родственниками.
+            </p>
+        </article>
+
+        <article>
+            <h3>Время с родственниками</h3>
+            <p>
+                Мы ездим в гости к бабушкам и дедушкам,
+                а летом отправляемся в семейные поездки.
+            </p>
+        </article>
+
+        <article>
+            <h3>Семейное общение</h3>
+            <p>
+                Для нашей семьи важно поддерживать связь
+                с близкими, интересоваться их делами
+                и проводить время вместе.
+            </p>
+        </article>
+
+        <article>
+            <h3>Семейные встречи</h3>
+            <p>
+                Совместные чаепития и разговоры за столом
+                могут стать ещё одним приятным способом
+                сохранять семейные воспоминания.
+            </p>
+        </article>
+    </section>
+
+    <section id="facts">
+        <h2>Интересные факты о семье</h2>
+
         <ul>
-          <li>По маминой линии: Лидия и Анатолий</li>
-          <li>По папиной линии: Алла и Анатолий</li>
+            <li>В нашей семье есть две ветви — мамина и папина.</li>
+            <li>Обоих моих дедушек зовут Анатолий.</li>
+            <li>В родословной представлены четыре поколения.</li>
+            <li>История семьи связана с Латвией и Ставропольским краем.</li>
+            <li>В моей семье есть младшая или старшая сестра Полина.</li>
         </ul>
-      </li>
-      <li>Второе поколение — родители
-        <ul>
-          <li>Мама — Светлана</li>
-          <li>Папа — Валерий</li>
-        </ul>
-      </li>
-      <li>Третье поколение — дети
-        <ul>
-          <li>Я — Арина</li>
-          <li>Моя сестра — Полина</li>
-        </ul>
-      </li>
-     </ul>
-   </section>
-   <!-- Семейные традиции -->
-   <section>
-     <h2>Семейные традиции</h2>
-     <article>
-      <h3>Праздники</h3>
-      <p>Мы вместе встречаем Новый год, а дни рождения отмечаем за общим столом.</p>
-     </article>
-     <article>
-      <h3>Время вместе</h3>
-      <p>Мы ездим в гости к бабушкам и дедушкам, а летом отправляемся в семейные поездки.</p>
-     </article>
-   </section>
-   <!-- Факты о семье -->
-   <section>
-     <h2>Интересные факты</h2>
-     <ul>
-      <li>Обоих моих дедушек зовут <strong>Анатолий</strong>.</li>
-      <li>На этом дереве показаны три поколения нашей семьи.</li>
-     </ul>
-   </section>
- </main>
- <!-- Подвал -->
- <footer>
-   <p>&copy; 2026 Попова Арина Валерьевна</p>
- </footer>
+
+        <h3>Что важно для нашей семьи</h3>
+
+        <ol>
+            <li>Поддерживать связь между поколениями.</li>
+            <li>Помнить своих предков и их историю.</li>
+            <li>Сохранять семейные традиции.</li>
+            <li>Проводить время с близкими.</li>
+        </ol>
+    </section>
+
+    <section id="family-values">
+        <h2>Семейные ценности</h2>
+
+        <article>
+            <h3>Что объединяет нашу семью</h3>
+
+            <dl>
+                <dt><strong>Поддержка</strong></dt>
+                <dd>Готовность помогать друг другу в разных ситуациях.</dd>
+
+                <dt><strong>Уважение</strong></dt>
+                <dd>Внимательное отношение к старшим и младшим членам семьи.</dd>
+
+                <dt><strong>Забота</strong></dt>
+                <dd>Участие в жизни близких и внимание к их потребностям.</dd>
+
+                <dt><strong>Память</strong></dt>
+                <dd>Сохранение историй и воспоминаний предыдущих поколений.</dd>
+            </dl>
+        </article>
+    </section>
+
+    <aside>
+        <h2>Почему мне важна моя родословная</h2>
+
+        <p>
+            Изучение семейной истории помогает лучше понимать
+            свои корни, узнавать о жизни предыдущих поколений
+            и ценить близких людей.
+        </p>
+
+        <blockquote>
+            <p>
+                Семья — это связь поколений, воспоминания,
+                поддержка и история, которую мы продолжаем.
+            </p>
+        </blockquote>
+    </aside>
+
+</main>
+
+<footer>
+    <p>Моя родословная — лабораторная работа №1</p>
+    <p>Попова Арина Валерьевна</p>
+    <p><a href="index.html">Вернуться на главную страницу</a></p>
+    <p>&copy; 2026</p>
+</footer>
+
 </body>
 </html>
