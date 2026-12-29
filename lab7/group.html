@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Группа – Арина | Программная инженерия</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <!-- Шапка: логотип и главное меню -->
+    <header class="site-header">
+     <div class="brand">
+       <img class="brand-logo" src="images/logo.png" alt="" width="56" height="56">
+       <h1>Арина | Программная инженерия</h1>
+     </div>
+     <input type="checkbox" id="burger" class="burger-toggle" aria-label="Открыть меню">
+      <label for="burger" class="burger"><span></span><span></span><span></span></label>
+      <nav class="site-menu" aria-label="Главное меню">
+       <ul>
+         <li><a href="index.html">Главная</a></li>
+         <li><a href="about.html">Обо мне</a></li>
+         <li><a href="friends.html">Друзья</a></li>
+         <li><a href="hobbies.html">Увлечения</a></li>
+         <li><a href="group.html" aria-current="page">Группа</a></li>
+       </ul>
+     </nav>
+    </header>
+    <!-- Левая боковая панель: навигация по странице -->
+    <nav class="side-nav" aria-label="Разделы страницы">
+     <h2>Навигация</h2>
+     <ul>
+       <li><a href="#group">Моя группа</a></li>
+       <li><a href="#students">Студенты группы</a></li>
+     </ul>
+     <p>ПИЖ-б-о-26-1, «Программная инженерия».</p>
+    </nav>
+    <!-- Основное содержимое -->
+    <main class="content">
+     <section id="group">
+       <h2>Моя группа</h2>
+       <img class="group-photo" src="images/group.jpg" alt="Фотография учебной группы ПИЖ-б-о-26-1" width="500" height="314">
+       <p>Я учусь в группе <strong>ПИЖ-б-о-26-1</strong> на направлении «Программная инженерия». В группе примерно 30 человек. Мы вместе занимаемся учёбой, ходим на мероприятия и участвуем в проектах.</p>
+       <p>Наша группа очень дружная и весёлая. Мы поддерживаем друг друга, помогаем с учёбой и проводим время вместе не только на парах.</p>
+       <p>Здесь учатся разные люди, но всех нас объединяет желание учиться и развиваться в сфере программирования.</p>
+     </section>
+     <section id="students">
+       <h2>Студенты группы</h2>
+       <div class="cards-grid">
+         <article class="card">
+           <h3>Староста</h3>
+           <p>Анна помогает организовывать работу группы и поддерживает связь с преподавателями.</p>
+         </article>
+         <article class="card">
+           <h3>Актив</h3>
+           <p>Участвует в подготовке мероприятий, конференций и проектов группы.</p>
+         </article>
+         <article class="card">
+           <h3>Все студенты</h3>
+           <p>Около 30 человек, объединённых желанием учиться и развиваться.</p>
+         </article>
+       </div>
+     </section>
+    <section id="schedule">
+<h2>Расписание</h2>
+<div class="table-wrap">
+<table class="schedule">
+<caption>Расписание на 21–26.12.2026, 1 подгруппа</caption>
+<thead><tr><th scope="col">День</th><th scope="col">Время</th><th scope="col">Предмет</th><th scope="col">Занятие</th><th scope="col">Аудитория, преподаватель</th></tr></thead>
+<tbody>
+<tr><th scope="rowgroup" rowspan="2">Пн 21.12</th><td>15:00–16:30</td><td>Введение в программирование и алгоритмы</td><td>лаб. работа, подгр. 1</td><td>9-314, Николаев Е. И.</td> </tr>
+<tr><td>16:50–18:20</td><td>Информационные технологии и программирование</td><td>лаб. работа, подгр. 1</td><td>9-314, Новикова Е. Н.</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="4">Вт 22.12</th><td>08:00–09:30</td><td>Физическая культура и спорт</td><td>практика, подгр. 1, 2</td><td>9-302, Гладкий К. И.</td></tr> <tr><td>09:40–11:10</td><td>Алгебра</td><td>практика, подгр. 1, 2</td><td>22-117, Даржания А. Д.</td></tr>
+<tr><td>11:20–12:50</td><td>Введение в математический анализ</td><td>лекция</td><td>9-102, Тимофеева Е. Ф.</td></tr>
+<tr><td>13:20–14:50</td><td>История России</td><td>лекция</td><td>9-2а, Любушкина Е. Ю.</td> </tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="2">Ср 23.12</th><td>15:00–16:30</td><td>Введение во frontend- разработку</td><td>лаб. работа, подгр. 1</td><td>9-326, Новикова Е. Н.</td></tr> <tr><td>16:50–18:20</td><td>История России</td><td>практика, подгр. 1, 2</td><td>9-519а, Овсепян А. С.</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="3">Чт 24.12</th><td>08:00–09:30</td><td>Английский язык</td> <td>практика, подгр. 1</td><td>9-509а, Цыбулевская А. В.</td></tr> <tr><td>09:40– 11:10</td><td>Английский язык</td><td>практика, подгр. 1</td><td>9-509а, Цыбулевская А. В.</td></tr>
+<tr><td>11:20–12:50</td><td>Введение в математический анализ</td><td>лаб. работа, подгр. 1, 2</td><td>9-428а, Давиденко Е. В.</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="2">Пт 25.12</th><td>16:50–18:20</td><td>Введение в DevOps</td><td>лекция</td><td>дистанционно, Бобылев Д. М.</td></tr> <tr><td>18:30– 20:00</td><td>Введение в DevOps</td><td>лекция</td><td>дистанционно, Бобылев Д. М.</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="1">Сб 26.12</th><td>15:00–16:30</td><td>Проектная деятельность</td><td>практика, подгр. 1, 2</td><td>дистанционно, Пирогов П. И.</td></tr> </tbody>
+<tfoot><tr><td colspan="5">Всего занятий за неделю: 14</td></tr></tfoot>
+</table>
+</div>
+</section>
+<section id="register">
+<h2>Регистрация</h2>
+<form class="form" action="#" method="post" enctype="multipart/form-data">
+<fieldset>
+  <legend>Личные данные</legend>
+  <label for="first">Имя</label>
+  <input type="text" id="first" name="first" required minlength="2">
+  <label for="last">Фамилия</label>
+  <input type="text" id="last" name="last" required minlength="2">
+  <label for="birth">Дата рождения</label>
+  <input type="date" id="birth" name="birth" required max="2012-12-31">
+  <div class="radios">Пол:
+    <label><input type="radio" name="gender" value="f" required> женский</label>
+    <label><input type="radio" name="gender" value="m"> мужской</label>
+  </div>
+  <label for="country">Страна</label>
+  <select id="country" name="country" required>
+    <option value="">Выберите…</option><option value="ru">Россия</option><option value="by">Беларусь</option><option value="kz">Казахстан</option>
+  </select>
+</fieldset>
+<fieldset>
+  <legend>Учётная запись</legend>
+  <label for="pass">Пароль (от 8 символов)</label>
+  <input type="password" id="pass" name="pass" required minlength="8">
+  <label for="pass2">Подтверждение пароля</label>
+  <input type="password" id="pass2" name="pass2" required minlength="8">
+  <label for="avatar">Фото</label>
+  <input type="file" id="avatar" name="avatar" accept="image/*" required>
+  <label class="check"><input type="checkbox" name="rules" required> Принимаю соглашение</label>
+</fieldset>
+  <button type="submit">Зарегистрироваться</button>
+</form>
+</section>
+</main>
+    <!-- Правая боковая панель -->
+    <aside class="side-info">
+     <h2>Полезные ссылки</h2>
+     <p>Сайт университета: <a href="https://www.ncfu.ru" target="_blank" rel="noopener noreferrer">СКФУ</a>.</p>
+     <p>Моя страница ВКонтакте: <a href="https://vk.ru/ariivevii" target="_blank" rel="noopener noreferrer">vk.ru/ariivevii</a>.</p>
+     <p>Если вы тоже учитесь в СКФУ и хотите познакомиться — пишите мне.</p>
+    </aside>
+    <footer class="site-footer">
+     <p>&copy; 2026 Попова Арина Валерьевна</p>
+    </footer>
+  </div>
+</body>
+</html>
