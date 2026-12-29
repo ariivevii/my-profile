@@ -1,158 +1,127 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Арина | Программная инженерия</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Мой профиль — Попова Арина</title>
+ <style>
+   table, th, td { border: 1px solid black; border-collapse: collapse; }
+   th, td { padding: 6px; }
+ </style>
 </head>
 <body>
-  <div class="page">
-    <!-- Шапка: логотип и главное меню -->
-    <header class="site-header">
-      <div class="ticker"><span>✿ Добро пожаловать на мой сайт-профиль! ✿ СКФУ, группа ПИЖ-б-о-26-1 ✿</span></div>
-      <div class="brand">
-        <img class="brand-logo" src="images/logo.png" alt="" width="56" height="56">
-        <h1>Арина | Программная инженерия</h1>
-      </div>
-      <input type="checkbox" id="burger" class="burger-toggle" aria-label="Открыть меню">
-      <label for="burger" class="burger"><span></span><span></span><span></span></label>
-      <nav class="site-menu" aria-label="Главное меню">
-        <ul>
-          <li><a href="index.html" aria-current="page">Главная</a></li>
-          <li><a href="about.html">Обо мне</a></li>
-          <li><a href="friends.html">Друзья</a></li>
-          <li><a href="hobbies.html">Увлечения</a></li>
-          <li><a href="group.html">Группа</a></li>
-        </ul>
-      </nav>
-    </header>
-
-    <!-- Левая боковая панель: навигация по странице -->
-    <nav class="side-nav" aria-label="Разделы страницы">
-      <h2>Навигация</h2>
+ <!-- Шапка страницы -->
+ <header>
+   <h1>Попова Арина Валерьевна</h1>
+   <p><strong>Студентка</strong> направления «Программная инженерия»</p> <p>СКФУ · Ставрополь</p>
+ </header>
+ <!-- Навигация по разделам страницы -->
+ <nav>
+   <h2>Навигация</h2>
+   <ul>
+     <li><a href="#about">Обо мне</a></li>
+     <li><a href="#info">Краткая информация</a></li>
+     <li><a href="#skills">Навыки</a></li>
+     <li><a href="#achievements">Достижения</a></li>
+     <li><a href="#plans">Планы на год</a></li>
+     <li><a href="#contacts">Контакты</a></li>
+   </ul>
+ </nav>
+ <!-- Основное содержимое -->
+ <main>
+   <section id="about">
+     <h2>Обо мне</h2>
+     <article>
+      <h3>Моя история</h3>
+      <img src="images/photo.jpg" alt="Фотография Поповой Арины Валерьевны" width="200" height="278">
+      <p>Меня зовут <strong>Арина</strong>. Я студентка <em>Северо-Кавказского федерального университета</em> (СКФУ), обучаюсь на направлении
+      «Программная инженерия», профиль — <strong>разработка и сопровождение программного обеспечения</strong>.</p>
+ <p>Изначально я поступила на направление «Прикладная информатика в экономике», но в процессе учёбы поняла, что мне интереснее именно разработка.
+ Поэтому я приняла решение перевестись на «Программную инженерию» —
+ это был осознанный шаг к профессии, которой я хочу заниматься.</p>
+ <p>Сейчас я изучаю веб-технологии: <em>HTML</em>, <em>CSS</em> и основы <em>JavaScript</em>. Мне нравится видеть результат своей работы сразу — когда код превращается в красивую и удобную страницу.</p>
+ <hr>
+ <p>Помимо учёбы, я участвую в студенческих мероприятиях и конференциях СКФУ, где можно познакомиться с другими студентами, обменяться опытом и узнать много нового о современных технологиях.</p>
+ <blockquote>
+   <p>«Программирование — это не про то, как писать код, а про то, как решать задачи».</p>
+ </blockquote>
+     <p>Моя цель — стать квалифицированным разработчиком, который умеет создавать качественные и полезные программные продукты.</p> </article>
+ </section>
+ <section id="info">
+   <h2>Краткая информация</h2>
+   <table>
+     <tbody>
+     <tr><th>Параметр</th><th>Значение</th></tr>
+     <tr><td>ФИО</td><td>Попова Арина Валерьевна</td></tr>
+     <tr><td>Вуз</td><td>СКФУ (Северо-Кавказский федеральный университет)</td></tr> <tr><td>Направление</td><td>Программная инженерия</td></tr>
+     <tr><td>Профиль</td><td>Разработка и сопровождение программного обеспечения</td></tr> <tr><td>Курс</td><td>1 курс (перевод с «Прикладной информатики в экономике»)</td></tr> <tr><td>Город</td><td>Ставрополь</td></tr>
+     </tbody>
+   </table>
+ </section>
+ <section id="skills">
+   <h2>Навыки</h2>
+   <ul>
+     <li>Программирование
       <ul>
-        <li><a href="#welcome">Приветствие</a></li>
-        <li><a href="#news">Новости</a></li>
-        <li><a href="#pages">Разделы сайта</a></li>
-      </ul>
-      <p>Добро пожаловать на мой сайт-профиль.</p>
-      <button type="button" id="theme-btn">Сменить тему</button>
-    </nav>
-
-    <!-- Основное содержимое -->
-    <main class="content">
-      <button type="button" id="hello-btn">Показать приветствие</button>
-
-      <section id="welcome">
-        <h2>Добро пожаловать!</h2>
-        <img id="logo" src="images/logo.png" alt="Логотип сайта «Арина | Программная инженерия»" width="200" height="200">
-        <p>Этот сайт — мой личный профиль. Здесь вы сможете узнать <a href="about.html">обо мне</a>, познакомиться с моими <a href="friends.html">друзьями</a>, узнать о моих <a href="hobbies.html">увлечениях</a> и посмотреть на мою <a href="group.html">учебную группу</a>.</p>
-        <p>Я студентка Северо-Кавказского федерального университета, направление «Программная инженерия». Мне нравится создавать полезные вещи, красивые интерфейсы и автоматизировать рутину. Пока я только начинаю свой путь в IT, но уже с интересом изучаю веб-технологии.</p>
-        <p class="highlight">Идея создать такой сайт пришла мне в рамках изучения веб-разработки.</p>
-        <p>Мне хотелось не просто написать код, а собрать всё, что меня окружает, в одном месте: рассказать о себе, о своих близких, об увлечениях и о том, чем я живу.</p>
-      </section>
-
-      <section id="news">
-        <h2>Новости</h2>
-        <div class="news-list">
-          <article class="card">
-            <h3>Перевод на «Программную инженерию»</h3>
-            <p>Я перевелась с направления «Прикладная информатика в экономике» на «Программную инженерию». Это был осознанный шаг к профессии, которой я хочу заниматься.</p>
-            <p>Перевод дался мне не сразу: нужно было сдать сессию, собрать документы и привыкнуть к новой группе. Но я ни разу не пожалела о своём решении.</p>
-          </article>
-          <article class="card">
-            <h3>Изучаю веб-технологии</h3>
-            <p>Сейчас я осваиваю HTML и CSS, а также готовлюсь к изучению JavaScript. Подробнее — в разделе <a href="about.html">«Обо мне»</a>.</p>
-            <p>Мне нравится, что результат виден сразу: написала код, открыла браузер — и страница оживает. Это мотивирует двигаться дальше.</p>
-          </article>
-          <article class="card">
-            <h3>Участие в студенческих мероприятиях</h3>
-            <p>Я принимаю участие в конференциях и мероприятиях СКФУ. Это помогает знакомиться с другими студентами и обмениваться опытом.</p>
-            <p>На таких мероприятиях можно найти единомышленников, задать вопросы преподавателям и послушать интересные доклады.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="pages">
-        <h2>Разделы сайта</h2>
-        <div class="cards-grid">
-          <article class="card">
-            <h3><a href="about.html">Обо мне</a></h3>
-            <p>Учёба, цели и навыки.</p>
-          </article>
-          <article class="card">
-            <h3><a href="friends.html">Друзья</a></h3>
-            <p>Мои близкие подруги.</p>
-          </article>
-          <article class="card">
-            <h3><a href="hobbies.html">Увлечения</a></h3>
-            <p>Спортивный зал и фортепиано.</p>
-          </article>
-          <article class="card">
-            <h3><a href="group.html">Группа</a></h3>
-            <p>Учебная группа ПИЖ-б-о-26-1.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="subscribe">
-        <h2>Подписка на новости</h2>
-        <form class="form validate" action="#" method="post" novalidate>
-          <label for="sub-email">Email</label>
-          <input type="email" id="sub-email" name="sub-email" required placeholder="you@example.com">
-          <small class="error" id="sub-email-error"></small>
-          <button type="submit">Подписаться</button>
-          <p class="success" hidden>Данные проверены, ошибок нет.</p>
-        </form>
-      </section>
-
-      <section id="feedback">
-        <h2>Обратная связь</h2>
-        <form class="form validate" action="#" method="post" novalidate>
-        <fieldset>
-          <legend>Ваши данные</legend>
-          <label for="name">Имя</label>
-          <input type="text" id="name" name="name" required minlength="2" maxlength="40">
-          <small class="error" id="name-error"></small>
-          <label for="email">Email</label>
-          <input type="email" id="email" name="email" required>
-          <small class="error" id="email-error"></small>
-        </fieldset>
-        <fieldset>
-          <legend>Сообщение</legend>
-          <label for="subject">Тема</label>
-          <input type="text" id="subject" name="subject" required maxlength="80">
-          <small class="error" id="subject-error"></small>
-          <label for="message">Текст сообщения</label>
-          <textarea id="message" name="message" rows="4" required minlength="10"></textarea>
-          <small class="error" id="message-error"></small>
-          <label class="check"><input type="checkbox" id="agree" name="agree" required> Согласна(-ен) на обработку данных</label>
-          <small class="error" id="agree-error"></small>
-        </fieldset>
-          <button type="submit">Отправить</button>
-          <button type="reset">Очистить</button>
-          <p class="success" hidden>Данные проверены, ошибок нет.</p>
-        </form>
-      </section>
-    </main>
-
-    <!-- Правая боковая панель -->
-    <aside class="side-info">
-      <h2>Полезные ссылки</h2>
-      <p>Официальный сайт университета: <a href="https://www.ncfu.ru" target="_blank" rel="noopener noreferrer">СКФУ</a>.</p>
-      <p>Моя страница ВКонтакте: <a href="https://vk.ru/ariivevii" target="_blank" rel="noopener noreferrer">vk.ru/ariivevii</a>.</p>
-      <p>Если у вас есть вопросы — пишите мне, я всегда рада общению.</p>
-    </aside>
-
-    <footer class="site-footer">
-      <p>&copy; 2026 Попова Арина Валерьевна</p>
-      <p id="clock"></p>
-    </footer>
-  </div>
-  <script src="script.js"></script>
+        <li>Python — базовый уровень</li>
+        <li>Основы алгоритмов и структур данных</li> </ul>
+   </li>
+   <li>Веб-разработка
+     <ul>
+      <li>HTML — базовый уровень</li>
+      <li>CSS — начальный уровень</li>
+     </ul>
+   </li>
+   <li>Инструменты
+     <ul>
+      <li>MS Excel — уверенно</li>
+      <li>MS Word, PowerPoint</li>
+     </ul>
+   </li>
+   <li>Soft skills
+     <ul>
+      <li>Работа в команде</li>
+      <li>Умение искать информацию и учиться самостоятельно</li> </ul>
+   </li>
+ </ul>
+   <h3>Описание навыков</h3>
+   <dl>
+     <dt>Python</dt>
+     <dd>Базовый синтаксис, работа со списками, словарями, функциями.</dd>
+     <dt>HTML</dt>
+     <dd>Создание структуры страницы: заголовки, абзацы, списки, таблицы, ссылки.</dd> <dt>MS Excel</dt>
+     <dd>Работа с таблицами, формулами, сортировкой и фильтрацией данных.</dd> <dt>Работа в команде</dt>
+     <dd>Умение распределять задачи, слушать других и доводить дело до конца.</dd> </dl>
+ </section>
+ <section id="achievements">
+   <h2>Достижения</h2>
+   <ol>
+     <li>Принимаю участие в мероприятиях СКФУ.</li>
+     <li>Участвую в студенческих конференциях.</li>
+     <li>Перевелась на направление «Программная инженерия» — осознанный шаг к профессии.</li> <li>Самостоятельно изучаю HTML и CSS.</li>
+     <li>Освоила базовый курс по Python.</li>
+     <li>Умею работать с большими объёмами информации и таблицами в Excel.</li>
+   </ol>
+ </section>
+   <aside id="plans">
+     <h2>Планы на год</h2>
+     <ul>
+      <li>Закрыть сессию без троек.</li>
+      <li>Сделать первый учебный проект на HTML/CSS.</li>
+      <li>Начать изучать JavaScript.</li>
+      <li>Разобраться с системой контроля версий Git.</li>
+      <li>Принять участие в студенческом хакатоне или IT-мероприятии.</li> <li>Найти стажировку или практику в IT-компании.</li>
+     </ul>
+   </aside>
+ </main>
+ <!-- Подвал с контактами -->
+ <footer id="contacts">
+     <h2>Контакты</h2>
+     <ul>
+      <li>Email: <a
+href="mailto:popovaarina4141@yandex.ru">popovaarina4141@yandex.ru</a></li> <li>Город: Ставрополь</li>
+      <li>Вуз: <a href="https://www.ncfu.ru" target="_blank">СКФУ</a></li>
+     </ul>
+     <p>&copy; 2026 Попова Арина Валерьевна</p>
+ </footer>
 </body>
 </html>
