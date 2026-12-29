@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Обо мне – Арина | Программная инженерия</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <!-- Шапка: логотип и главное меню -->
+    <header class="site-header">
+     <div class="brand">
+       <img class="brand-logo" src="images/logo.png" alt="" width="56" height="56">
+       <h1>Арина | Программная инженерия</h1>
+     </div>
+     <nav class="site-menu" aria-label="Главное меню">
+       <ul>
+         <li><a href="index.html">Главная</a></li>
+         <li><a href="about.html" aria-current="page">Обо мне</a></li>
+         <li><a href="friends.html">Друзья</a></li>
+         <li><a href="hobbies.html">Увлечения</a></li>
+         <li><a href="group.html">Группа</a></li>
+       </ul>
+     </nav>
+    </header>
+    <!-- Левая боковая панель: навигация по странице -->
+    <nav class="side-nav" aria-label="Разделы страницы">
+     <h2>Навигация</h2>
+     <ul>
+       <li><a href="#about">Обо мне</a></li>
+       <li><a href="#skills">Навыки</a></li>
+     </ul>
+     <p>Коротко о себе и своих навыках.</p>
+    </nav>
+    <!-- Основное содержимое -->
+    <main class="content">
+     <section id="about">
+       <h2>Обо мне</h2>
+       <div class="profile-grid">
+         <figure>
+           <img src="images/photo.jpg" alt="Фотография Поповой Арины Валерьевны" width="220" height="306">
+           <figcaption>Попова Арина, студентка СКФУ</figcaption>
+         </figure>
+         <div>
+       <p>Меня зовут <strong>Арина</strong>, я родилась и живу в <em>Ставрополе</em>. Сейчас я студентка <strong>Северо-Кавказского федерального университета</strong>, направление «Программная инженерия».</p>
+       <p>Изначально я поступила на «Прикладную информатику в экономике», но поняла, что меня больше привлекает создание программ, чем работа с данными и таблицами. Поэтому я перевелась на «Программную инженерию».</p>
+       <p>Сейчас я только начинаю свой путь в IT. Я пробую разное: изучаю <em>HTML</em>, <em>CSS</em>, основы <em>Python</em>, <em>JavaScript</em> и <em>C++</em>.</p>
+       <p>В программировании меня вдохновляет возможность создавать полезные вещи, красивые интерфейсы и автоматизировать рутину.</p>
+       <p class="important">Моя цель на ближайшие 2–3 года — стать junior-разработчиком, делать новые проекты и плотно развиваться в этой сфере.</p>
+       <p>Помимо учёбы, я играю на фортепиано, очень люблю животных, особенно кошек, занималась спортом и ходила на танцы, а сейчас занимаюсь в спортивном зале.</p>
+       <p>Я считаю себя открытым и отзывчивым человеком. В работе стараюсь быть внимательной к деталям и доводить начатое до конца.</p>
+       <blockquote>
+         <p>«Программирование — это не про то, как писать код, а про то, как решать задачи».</p>
+       </blockquote>
+         </div>
+       </div>
+     </section>
+     <section id="skills">
+       <h2>Навыки</h2>
+       <p>Навыки, которые я уже освоила или сейчас изучаю.</p>
+       <div class="cards-grid">
+         <article class="card">
+           <h3>Программирование</h3>
+           <ul>
+             <li>Python – базовый уровень</li>
+             <li>Основы алгоритмов и структур данных</li>
+             <li>C++ – изучаю</li>
+           </ul>
+         </article>
+         <article class="card">
+           <h3>Веб-разработка</h3>
+           <ul>
+             <li>HTML – базовый уровень</li>
+             <li>CSS – начальный уровень</li>
+             <li>JavaScript – изучаю</li>
+           </ul>
+         </article>
+         <article class="card">
+           <h3>Личные качества</h3>
+           <ul>
+             <li>Перфекционизм</li>
+             <li>Отзывчивость</li>
+             <li>Открытость</li>
+             <li>Умение доводить дело до конца</li>
+           </ul>
+         </article>
+       </div>
+     </section>
+    </main>
+    <!-- Правая боковая панель -->
+    <aside class="side-info">
+     <h2>Интересный факт</h2>
+     <p>Первую HTML-страницу я сделала в рамках лабораторной работы №1.</p>
+     <p>Моя страница ВКонтакте: <a href="https://vk.ru/ariivevii" target="_blank" rel="noopener noreferrer">vk.ru/ariivevii</a>.</p>
+     <p>Мой GitHub: <a href="https://github.com/ariivevii" target="_blank" rel="noopener noreferrer">github.com/ariivevii</a>.</p>
+    </aside>
+    <footer class="site-footer">
+     <p>&copy; 2026 Попова Арина Валерьевна</p>
+    </footer>
+  </div>
+</body>
+</html>

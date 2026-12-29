@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Группа – Арина | Программная инженерия</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <!-- Шапка: логотип и главное меню -->
+    <header class="site-header">
+     <div class="brand">
+       <img class="brand-logo" src="images/logo.png" alt="" width="56" height="56">
+       <h1>Арина | Программная инженерия</h1>
+     </div>
+     <input type="checkbox" id="burger" class="burger-toggle" aria-label="Открыть меню">
+      <label for="burger" class="burger"><span></span><span></span><span></span></label>
+      <nav class="site-menu" aria-label="Главное меню">
+       <ul>
+         <li><a href="index.html">Главная</a></li>
+         <li><a href="about.html">Обо мне</a></li>
+         <li><a href="friends.html">Друзья</a></li>
+         <li><a href="hobbies.html">Увлечения</a></li>
+         <li><a href="group.html" aria-current="page">Группа</a></li>
+       </ul>
+     </nav>
+    </header>
+    <!-- Левая боковая панель: навигация по странице -->
+    <nav class="side-nav" aria-label="Разделы страницы">
+     <h2>Навигация</h2>
+     <ul>
+       <li><a href="#group">Моя группа</a></li>
+       <li><a href="#students">Студенты группы</a></li>
+     </ul>
+     <p>ПИЖ-б-о-26-1, «Программная инженерия».</p>
+    </nav>
+    <!-- Основное содержимое -->
+    <main class="content">
+     <section id="group">
+       <h2>Моя группа</h2>
+       <img class="group-photo" src="images/group.jpg" alt="Фотография учебной группы ПИЖ-б-о-26-1" width="500" height="314">
+       <p>Я учусь в группе <strong>ПИЖ-б-о-26-1</strong> на направлении «Программная инженерия». В группе примерно 30 человек. Мы вместе занимаемся учёбой, ходим на мероприятия и участвуем в проектах.</p>
+       <p>Наша группа очень дружная и весёлая. Мы поддерживаем друг друга, помогаем с учёбой и проводим время вместе не только на парах.</p>
+       <p>Здесь учатся разные люди, но всех нас объединяет желание учиться и развиваться в сфере программирования.</p>
+     </section>
+     <section id="students">
+       <h2>Студенты группы</h2>
+       <div class="cards-grid">
+         <article class="card">
+           <h3>Староста</h3>
+           <p>Анна помогает организовывать работу группы и поддерживает связь с преподавателями.</p>
+         </article>
+         <article class="card">
+           <h3>Актив</h3>
+           <p>Участвует в подготовке мероприятий, конференций и проектов группы.</p>
+         </article>
+         <article class="card">
+           <h3>Все студенты</h3>
+           <p>Около 30 человек, объединённых желанием учиться и развиваться.</p>
+         </article>
+       </div>
+     </section>
+    </main>
+    <!-- Правая боковая панель -->
+    <aside class="side-info">
+     <h2>Полезные ссылки</h2>
+     <p>Сайт университета: <a href="https://www.ncfu.ru" target="_blank" rel="noopener noreferrer">СКФУ</a>.</p>
+     <p>Моя страница ВКонтакте: <a href="https://vk.ru/ariivevii" target="_blank" rel="noopener noreferrer">vk.ru/ariivevii</a>.</p>
+     <p>Если вы тоже учитесь в СКФУ и хотите познакомиться — пишите мне.</p>
+    </aside>
+    <footer class="site-footer">
+     <p>&copy; 2026 Попова Арина Валерьевна</p>
+    </footer>
+  </div>
+</body>
+</html>
